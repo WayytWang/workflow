@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>城市演出活力地图</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="map-panel">
+      <h2 class="panel-title">城市演出活力地图</h2>
+      <div id="map-container"></div>
+    </div>
+
+    <div id="ranking-panel">
+      <div class="ranking-header">
+        <h2 class="panel-title">城市排行榜</h2>
+        <select id="province-filter">
+          <option value="">全部省份</option>
+        </select>
+      </div>
+      <ul id="ranking-list"></ul>
+    </div>
+
+    <div id="detail-panel" class="hidden">
+      <button id="detail-close">✕</button>
+      <h3 id="detail-city-name"></h3>
+      <p id="detail-total"></p>
+      <ul id="detail-breakdown"></ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

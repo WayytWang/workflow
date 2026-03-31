@@ -1,0 +1,12 @@
+# Go binaries
+*.exe
+*.exe~
+city-vitality-map/backend/server.exe
+city-vitality-map/backend/server.exe~
+
+# Go build cache
+city-vitality-map/backend/vendor/
+
+# OS
+.DS_Store
+Thumbs.db
